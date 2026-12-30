@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WordGen v0.5.1-ds — Complex Chinese Word Showcase</title>
+<link rel="stylesheet" href="showcase.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="title-row">
+      <h1>WordGen <span>v0.5.1-ds</span> — Complex Chinese Word Showcase</h1>
+      <div class="chip-row" id="meta-chips"></div>
+    </div>
+    <p id="subtitle">Loading showcase data…</p>
+  </div>
+</header>
+<main class="wrap">
+  <section class="kpis" id="kpis"></section>
+  <section class="bar">
+    <div class="tabs" id="tabs"></div>
+    <input type="search" id="search" placeholder="Search case ID, title, prompt, or file…">
+    <button type="button" class="flt" id="toggle-all-cmp">Toggle All Compare Mode</button>
+  </section>
+  <section class="grid" id="grid"></section>
+</main>
+<div id="lb" aria-hidden="true">
+  <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="Previous">&#8592;</button>
+  <figure class="lb-fig">
+    <img id="lb-img" alt="Rendered Word page">
+    <figcaption id="lb-cap"></figcaption>
+  </figure>
+  <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Next">&#8594;</button>
+  <button type="button" class="lb-close" id="lb-close" aria-label="Close">&times;</button>
+</div>
+<footer class="wrap">
+  Dev 50 showcase only (zero Blind OfficeVal cases). Generated with DeepSeek-v4.1-flash-1214 multimodal OOXML agent; rendered offline via LibreOffice + pypdfium2 to WebP.
+</footer>
+<script src="showcase.js"></script>
+</body>
+</html>
