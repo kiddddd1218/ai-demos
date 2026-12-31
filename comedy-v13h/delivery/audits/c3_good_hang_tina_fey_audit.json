@@ -1,0 +1,23 @@
+{
+  "episode": "c3_good_hang_tina_fey",
+  "output_mp3": "delivery/c3_good_hang_tina_fey_v13h_zh.mp3",
+  "mp3_mb": 37.93,
+  "dur_s": 2370.5,
+  "dur_min": 39.51,
+  "turns": 270,
+  "vox_rtf": 0.77,
+  "vox_retries": 1,
+  "bgm_source": "verified_pure_music_139.6s_12.8s",
+  "music_slots": 7,
+  "laughs_inserted": 4,
+  "sil_pct": 12.1,
+  "pauses_gt_250ms": 158,
+  "buzz_pct": 1.05,
+  "m_thick": 7.07,
+  "f0_med_hz": 197.5,
+  "f0_std_st": 3.82,
+  "spot_cer_mean_pct": 5.57,
+  "spot_cer_med_pct": 2.85,
+  "spot_ecapa_en_mean": 0.372,
+  "ep_wall_min": 38.67
+}

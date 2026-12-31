@@ -1,0 +1,23 @@
+{
+  "episode": "c8_normal_gossip_renovation",
+  "output_mp3": "delivery/c8_normal_gossip_renovation_v13h_zh.mp3",
+  "mp3_mb": 44.36,
+  "dur_s": 2772.5,
+  "dur_min": 46.21,
+  "turns": 325,
+  "vox_rtf": 0.774,
+  "vox_retries": 0,
+  "bgm_source": "none_dry_only",
+  "music_slots": 0,
+  "laughs_inserted": 3,
+  "sil_pct": 11.7,
+  "pauses_gt_250ms": 107,
+  "buzz_pct": 0.43,
+  "m_thick": 2.98,
+  "f0_med_hz": 231.9,
+  "f0_std_st": 3.76,
+  "spot_cer_mean_pct": 2.47,
+  "spot_cer_med_pct": 1.03,
+  "spot_ecapa_en_mean": 0.357,
+  "ep_wall_min": 42.75
+}

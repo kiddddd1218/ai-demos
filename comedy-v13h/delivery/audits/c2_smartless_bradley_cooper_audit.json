@@ -1,0 +1,23 @@
+{
+  "episode": "c2_smartless_bradley_cooper",
+  "output_mp3": "delivery/c2_smartless_bradley_cooper_v13h_zh.mp3",
+  "mp3_mb": 45.93,
+  "dur_s": 2870.3,
+  "dur_min": 47.84,
+  "turns": 437,
+  "vox_rtf": 0.785,
+  "vox_retries": 1,
+  "bgm_source": "director_smartless_theme_mp3",
+  "music_slots": 7,
+  "laughs_inserted": 6,
+  "sil_pct": 11.8,
+  "pauses_gt_250ms": 272,
+  "buzz_pct": 1.11,
+  "m_thick": 23.73,
+  "f0_med_hz": 149.5,
+  "f0_std_st": 6.33,
+  "spot_cer_mean_pct": 5.03,
+  "spot_cer_med_pct": 1.35,
+  "spot_ecapa_en_mean": 0.348,
+  "ep_wall_min": 49.82
+}

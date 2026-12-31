@@ -1,0 +1,23 @@
+{
+  "episode": "c4_bad_friends_bobby_rudy",
+  "output_mp3": "delivery/c4_bad_friends_bobby_rudy_v13h_zh.mp3",
+  "mp3_mb": 41.57,
+  "dur_s": 2598.1,
+  "dur_min": 43.3,
+  "turns": 461,
+  "vox_rtf": 0.8,
+  "vox_retries": 2,
+  "bgm_source": "none_dry_only",
+  "music_slots": 0,
+  "laughs_inserted": 4,
+  "sil_pct": 20.6,
+  "pauses_gt_250ms": 521,
+  "buzz_pct": 2.22,
+  "m_thick": 2.76,
+  "f0_med_hz": 146.8,
+  "f0_std_st": 4.58,
+  "spot_cer_mean_pct": 2.76,
+  "spot_cer_med_pct": 0.0,
+  "spot_ecapa_en_mean": 0.407,
+  "ep_wall_min": 47.05
+}

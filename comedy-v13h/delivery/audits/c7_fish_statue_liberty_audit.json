@@ -1,0 +1,23 @@
+{
+  "episode": "c7_fish_statue_liberty",
+  "output_mp3": "delivery/c7_fish_statue_liberty_v13h_zh.mp3",
+  "mp3_mb": 29.12,
+  "dur_s": 1819.7,
+  "dur_min": 30.33,
+  "turns": 253,
+  "vox_rtf": 0.772,
+  "vox_retries": 0,
+  "bgm_source": "verified_pure_music_0.0s_16.0s",
+  "music_slots": 4,
+  "laughs_inserted": 0,
+  "sil_pct": 10.5,
+  "pauses_gt_250ms": 185,
+  "buzz_pct": 1.55,
+  "m_thick": 15.45,
+  "f0_med_hz": 164.9,
+  "f0_std_st": 5.56,
+  "spot_cer_mean_pct": 6.02,
+  "spot_cer_med_pct": 2.92,
+  "spot_ecapa_en_mean": 0.334,
+  "ep_wall_min": 31.97
+}

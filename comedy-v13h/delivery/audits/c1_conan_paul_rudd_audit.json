@@ -1,0 +1,23 @@
+{
+  "episode": "c1_conan_paul_rudd",
+  "output_mp3": "delivery/c1_conan_paul_rudd_v13h_zh.mp3",
+  "mp3_mb": 45.61,
+  "dur_s": 2850.6,
+  "dur_min": 47.51,
+  "turns": 438,
+  "vox_rtf": 0.767,
+  "vox_retries": 5,
+  "bgm_source": "stereo_side_intro_bumper",
+  "music_slots": 7,
+  "laughs_inserted": 5,
+  "sil_pct": 16.4,
+  "pauses_gt_250ms": 414,
+  "buzz_pct": 0.29,
+  "m_thick": 6.26,
+  "f0_med_hz": 200.0,
+  "f0_std_st": 6.42,
+  "spot_cer_mean_pct": 2.08,
+  "spot_cer_med_pct": 0.0,
+  "spot_ecapa_en_mean": 0.337,
+  "ep_wall_min": 47.3
+}
